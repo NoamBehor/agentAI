@@ -1,0 +1,7 @@
+{
+    "email": "noam@example.com",
+    "stocks": [
+        "AAPL",
+        "MSFT"
+    ]
+}
